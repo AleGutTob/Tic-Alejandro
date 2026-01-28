@@ -1,0 +1,84 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: aliceblue;
+}
+
+header {
+    background: aqua;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background: black;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: aqua;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    background: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+.cajahover {
+    width: 100%;
+    padding: 15px;
+    background: lightblue;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.cajahover:hover {
+    background: dodgerblue;
+    color: white;
+}
+.botonactive {
+    padding: 10px 20px;
+    background: coral;
+    border: none;
+    cursor: pointer;
+}
+
+.botonactive:active {
+    background: darkred;
+    color: white;
+}
+input:focus {
+    outline: none;
+    border: 2px solid dodgerblue;
+}
+input:checked {
+    accent-color: green;
+}
+.spaninteractivo {
+    display: inline-block;
+    padding: 2px 5px;
+}
+
+.spaninteractivo:hover {
+    background: blue;
+    color: white;
+}
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
